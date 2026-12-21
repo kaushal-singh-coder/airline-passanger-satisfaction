@@ -1,0 +1,5 @@
+{
+  "split": "80/20 stratified split, random_state=42",
+  "tuning": "3-fold StratifiedKFold RandomizedSearchCV; preprocessing is inside each pipeline",
+  "caution": "The validation partition has already been used for earlier model selection in the supplied notebook. Use a new untouched test split for an unbiased final estimate."
+}

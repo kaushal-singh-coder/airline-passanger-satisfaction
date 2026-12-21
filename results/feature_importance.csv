@@ -1,0 +1,27 @@
+Feature,Importance
+cat__Class_Business,0.23979025
+num__Online boarding,0.20530978
+cat__Type of Travel_Business travel,0.12404361
+num__Inflight wifi service,0.08089907
+cat__Class_Eco,0.069706716
+cat__Customer Type_Loyal Customer,0.06169595
+num__Inflight entertainment,0.048395082
+cat__Customer Type_disloyal Customer,0.03771289
+num__Seat comfort,0.031301867
+cat__Type of Travel_Personal Travel,0.01772272
+num__Checkin service,0.014611668
+num__On-board service,0.012458406
+num__Baggage handling,0.011609333
+num__Cleanliness,0.011205302
+num__Ease of Online booking,0.008637256
+num__Gate location,0.005173444
+num__Leg room service,0.0050770887
+num__Departure/Arrival time convenient,0.003272241
+num__Age,0.0026854468
+num__Flight Distance,0.001701211
+num__Arrival Delay in Minutes,0.001515219
+num__Food and drink,0.0013376307
+cat__Class_Eco Plus,0.0011774399
+cat__Gender_Male,0.0010509936
+cat__Gender_Female,0.001010793
+num__Departure Delay in Minutes,0.0008985862

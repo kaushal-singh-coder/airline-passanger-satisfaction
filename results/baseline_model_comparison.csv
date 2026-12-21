@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score,ROC-AUC
+Gaussian Naive Bayes,0.8744,0.8607,0.8515,0.8561,0.9313
+Decision Tree,0.918,0.9041,0.9096,0.9068,0.9171
+Logistic Regression,0.9047,0.9011,0.8793,0.8901,0.9459
+Random Forest,0.9583,0.9584,0.9461,0.9522,0.9763
+XGBoost,0.9601,0.9602,0.9484,0.9543,0.9786
